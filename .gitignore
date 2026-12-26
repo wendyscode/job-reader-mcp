@@ -1,0 +1,9 @@
+# 개인정보와 시험 원본은 올리지 않는다
+applied-companies.md
+eval-results*/
+*.csv
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
