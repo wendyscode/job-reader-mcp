@@ -1,0 +1,24 @@
+{
+  "acp": {
+    "enabled": true,
+    "dispatch": { "enabled": true },
+    "backend": "acpx",
+    "allowedAgents": ["hermes"]
+  },
+  "plugins": {
+    "entries": {
+      "acpx": {
+        "enabled": true,
+        "config": {
+          "agents": {
+            "hermes": {
+              "command": "/path/to/hermes",
+              "args": ["acp"]
+            }
+          },
+          "timeoutSeconds": 120
+        }
+      }
+    }
+  }
+}
